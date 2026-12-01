@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>badreelsextension</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header class="top-bar">
+    <div class="brand">
+      <a id="brand-site-link" class="logo-link" href="https://github.com/G61WREBWR/badreelsextension" target="_blank" rel="noopener noreferrer" title="https://github.com/G61WREBWR/badreelsextension">
+        <span class="logo">💩</span>
+      </a>
+      <div>
+        <h1 id="app-title">badreelsextension</h1>
+        <p id="app-subtitle">Control your Reels</p>
+      </div>
+    </div>
+
+    <div class="lang-picker" id="lang-picker">
+      <button type="button" id="lang-toggle" class="lang-toggle" aria-haspopup="listbox" aria-expanded="false">
+        <span class="lang-flag" id="lang-current-flag">🇺🇸</span>
+        <span class="lang-code" id="lang-current-code">EN</span>
+        <span class="lang-chevron" aria-hidden="true">▾</span>
+      </button>
+      <div class="lang-menu" id="lang-menu" role="listbox" hidden></div>
+    </div>
+  </header>
+
+  <div class="status" id="status">Connect your controller and press a button.</div>
+
+  <div class="controller-type-bar">
+    <label for="controller-type-select" id="controller-type-label">Controller icons</label>
+    <select id="controller-type-select" aria-label="Controller icons">
+      <option value="auto" id="opt-type-auto">Auto</option>
+      <option value="xbox" id="opt-type-xbox">Xbox</option>
+      <option value="playstation" id="opt-type-ps">PlayStation</option>
+      <option value="nintendo" id="opt-type-nintendo">Nintendo</option>
+    </select>
+  </div>
+
+  <div class="help" id="help-text">Click <b>Map</b> and press the controller button you want to use.</div>
+  <div id="mappings" class="mappings"></div>
+  <div class="footer">
+    <button id="reset" class="secondary">Reset default</button>
+    <button id="save" class="primary">Save</button>
+  </div>
+  <p class="note" id="note-text">Keep this settings page open while mapping. Then return to Reels.</p>
+  <script src="popup.js"></script>
+</body>
+</html>

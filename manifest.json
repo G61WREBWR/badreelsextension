@@ -1,0 +1,42 @@
+{
+  "manifest_version": 2,
+  "name": "badreelsextension",
+  "version": "0.1",
+  "description": "Uma extensão ruim para controler os Reels do Instagram com um controle compatível com a Gamepad API.",
+  "author": "G61WREBWR",
+  "homepage_url": "https://github.com/G61WREBWR/badreelsextension",
+  "icons": {
+    "32": "icons/poop-32.png",
+    "48": "icons/poop-48.png",
+    "96": "icons/poop-96.png"
+  },
+  "permissions": [
+    "storage",
+    "https://www.instagram.com/reels*"
+  ],
+  "browser_action": {
+    "default_title": "badreelsextension",
+    "default_icon": {
+      "32": "icons/poop-32.png",
+      "48": "icons/poop-48.png",
+      "96": "icons/poop-96.png"
+    },
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.instagram.com/reels*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "badreelsextension@local-extension"
+    }
+  }
+}
