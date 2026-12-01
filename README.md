@@ -11,3 +11,10 @@ Temporary installation in Firefox:
  5. Connect your controller via USB or Bluetooth.
  6. Open [www.instagram.com/reels](https://www.instagram.com/reels) and click the extension icon.
  7. You can also Map actions to whichever button you want, but don't forget to click **Save** first!
+
+## Supported languages
+- 🇺🇸 English (`en-US`)
+- 🇧🇷 Português (`pt-BR`)
+- 🇪🇸 Español (`es-ES`)
+- 🇨🇳 中文 (简体) (`zh-CN`)
+- 🇯🇵 日本語 (`ja-JP`)
