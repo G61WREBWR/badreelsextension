@@ -1,10 +1,6 @@
-# badreelsextension para Firefox (MVP)
+# badreelsextension para Firefox
 
-Extensão experimental para controlar vídeos curtos do Instagram Reels com um controle Xbox, PlayStation, Nintendo ou outro gamepad compatível com a Gamepad API.
-
-Repositório: https://github.com/G61WREBWR/badreelsextension  
-Autor: G61WREBWR  
-Licença: MIT
+Uma extensão ruim horrível para controlar os Reels do Instagram com um controle compatível com a Gamepad API.
 
 ## Instalação temporária no Firefox
 1. Extraia o ZIP para uma pasta.
