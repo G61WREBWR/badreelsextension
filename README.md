@@ -1,12 +1,13 @@
-# badreelsextension para Firefox
+badreelsextension for Firefox
 
-Uma extensão ruim horrível para controlar os Reels do Instagram com um controle compatível com a Gamepad API.
+A terrible, awful extension for controlling Instagram Reels with a controller compatible with the Gamepad API.
 
-## Instalação temporária no Firefox
-1. Extraia o ZIP para uma pasta.
-2. Abra `about:debugging#/runtime/this-firefox` no Firefox.
-3. Clique em **Carregar extensão temporária…**.
-4. Selecione o arquivo `manifest.json` dentro desta pasta.
-5. Conecte o controle por USB ou Bluetooth.
-6. Abra `https://www.instagram.com/reels` e clique no ícone da extensão.
-7. Você também pode **Mapear** as ações para o botão que desejar mas não se esqueça de **Salvar** antes!
+Temporary installation in Firefox:
+
+ 1. Extract the ZIP file to a folder.
+ 2. Open about:debugging#/runtime/this-firefox in Firefox.
+ 3. Click Load Temporary Add-on….
+ 4. Select the manifest.json file inside this folder.
+ 5. Connect your controller via USB or Bluetooth.
+ 6. Open [www.instagram.com/reels](https://www.instagram.com/reels) and click the extension icon.
+ 7. You can also Map actions to whichever button you want, but don't forget to click **Save** first!
